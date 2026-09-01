@@ -30,25 +30,22 @@ public class Main {
 //Задача 4
         System.out.println("Задача №4");
         byte agePeople = 7;
-        byte ageTeenager = 13;
-        byte ageStudent = 17;
-        byte ageAdult = 22;
         if (agePeople >= 2 && agePeople <= 6) {
             System.out.println("Если возраст человек равен " + agePeople + " ,то ему нужно ходить в детский сад");
         }
-        if (ageTeenager >= 7 && ageTeenager <= 17) {
-            System.out.println("Если возраст человека равен " + ageTeenager + " ,то ему нужно ходить в школу");
+        if (agePeople >= 7 && agePeople <= 17) {
+            System.out.println("Если возраст человека равен " + agePeople + " ,то ему нужно ходить в школу");
         }
-        if (ageStudent >= 18 && ageStudent <= 24) {
-            System.out.println("Если возраст человека равен " + ageStudent + " ,то его место в университете");
+        if (agePeople >= 18 && agePeople <= 24) {
+            System.out.println("Если возраст человека равен " + agePeople + " ,то его место в университете");
         }
-        if (ageAdult > 24) {
-            System.out.println("Если возраст человека равен " + ageAdult + " ,то ему пора ходить на работу");
+        if (agePeople > 24) {
+            System.out.println("Если возраст человека равен " + agePeople + " ,то ему пора ходить на работу");
         }
 //Задача 5
         System.out.println("Задача №5");
-        byte ageChild = 13;
-        if (ageChild < 5) {
+        byte ageChild = 15;
+        if (ageChild <= 5) {
             System.out.println("Если возраст ребенка равен " + ageChild + " ,то он не может кататься на аттракционах");
         }
         if (ageChild > 5 && ageChild < 14) {
@@ -59,22 +56,21 @@ public class Main {
         }
 //Задача 6
         System.out.println("Задача №6");
-        byte passengers = 60;
-        byte wagonСapacity = 102;
-        if (passengers < 70) {
+        byte passengers = 90;
+        if (passengers < 60) {
             System.out.println("Есть сидячие места");
-        } else if (passengers >= 70 && wagonСapacity <102) {
+        } else if (passengers >= 60 && passengers < 102) {
             System.out.println("Есть стоячие места");
         } else {
             System.out.println("Мест нет"); }
 //Задача 7
         { System.out.println("Задача №7");
             int one = 2;
-            int two = 4;
-            int three = 6;
-            if (one >= two && one <= three) {
+            int two = 8;
+            int three = 4;
+            if (one >= two && one >= three) {
              System.out.println("one - наибольшее число");
-            } else if (two >= one && two <= three) {
+            } else if (two >= one && two >= three) {
                 System.out.println("two - наибольшее число");
             } else {
                 System.out.println("three - наибольшее число");
